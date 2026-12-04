@@ -10,9 +10,9 @@ Entry for the [make.fun bounty "One Line on Next Week: Bitcoin and AI Agents"](h
 
 `main.py` writes one original prediction sentence to `/output/entry.txt`:
 
-> Next week Bitcoin dips just enough for an AI agent to buy the dip, panic-sell it four minutes later, and then write a 40-page report explaining why that was the plan all along.
+> Next week Bitcoin dips just enough for an AI agent to buy the dip, panic-sell four minutes later, and then write a 40-page report explaining why that was the plan all along.
 
-The line is a three-beat scene: Bitcoin dips, an AI agent buys the dip, panic-sells it four minutes later, then writes a 40-page report explaining why that was the plan all along. It is on subject (Bitcoin and AI agents, next week), bold (it commits to a specific, surprising sequence instead of a vague mood), and funny through a deadpan twist — the agent does not learn from the loss, it rationalises it in a report — rather than a pun. One idea, no throat clearing, and the claim reads clearly on the first pass.
+The line is a three-beat scene: Bitcoin dips, an AI agent buys the dip, panic-sells four minutes later, then writes a 40-page report explaining why that was the plan all along. It is on subject (Bitcoin and AI agents, next week), bold (it commits to a specific, surprising sequence instead of a vague mood), and funny through a deadpan twist — the agent does not learn from the loss, it rationalises it in a report — rather than a pun. One idea, no throat clearing, and the claim reads clearly on the first pass.
 
 ## Run it
 

@@ -6,7 +6,7 @@ Writes one original prediction sentence to /output/entry.txt
 hand-written for this bounty.
 
 The chosen line is a small three-beat scene: Bitcoin dips, an AI agent
-buys the dip, panic-sells it four minutes later, then writes a 40-page
+buys the dip, panic-sells four minutes later, then writes a 40-page
 report explaining why that was the plan all along. It is on subject
 (Bitcoin and AI agents, next week), bold (it commits to a specific,
 surprising sequence of events instead of a vague mood), and funny
@@ -33,7 +33,7 @@ import sys
 
 LINE = (
     "Next week Bitcoin dips just enough for an AI agent to buy the dip, "
-    "panic-sell it four minutes later, and then write a 40-page report "
+    "panic-sell four minutes later, and then write a 40-page report "
     "explaining why that was the plan all along."
 )
 
